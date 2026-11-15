@@ -2,7 +2,7 @@
 
 This workspace uses a Docker container to run `iotedgedev` commands with the project files mapped from the host.
 
-The docker container of Microsoft is used. For more information check [Microsoft Learn: Tutorial – Develop IoT Edge modules using Visual Studio Code](https://learn.microsoft.com/en-us/azure/iot-edge/tutorial-develop-for-linux?view=iotedge-1.4&tabs=c&pivots=iotedge-dev-cli)
+The docker container of Microsoft is used. For more information check [Microsoft Learn: Tutorial – Develop IoT Edge modules using Visual Studio Code](https://learn.microsoft.com/en-us/azure/iot-edge/tutorial-develop-for-linux?tabs=c&pivots=iotedge-dev-cli)
 
 For general information, see the **docker-microsoft branch**.
 

@@ -106,8 +106,8 @@ If you updated existing modules, remove old images on the device to force pullin
 ```bash
 # On the Raspberry Pi
 sudo iotedge system stop
-sudo docker rm -f $(docker ps -aq)  # Remove all containers
-sudo docker rmi <image-name>         # Remove specific old image
+sudo docker rm -f $(sudo docker ps -aq)  # Remove all containers
+sudo docker rmi -f $(sudo docker images -aq) # Remove all images
 sudo iotedge system restart
 ```
 

@@ -17,8 +17,6 @@ RUN rm -rf CMakeCache.txt CMakeFiles/ build/ && \
 
 # Helper stage to collect only required libraries
 FROM ${SDK_IMAGE} AS deps
-COPY --from=build /app/build/main /tmp/main
-
 RUN mkdir -p /runtime/lib /runtime/lib/aarch64-linux-gnu /runtime/etc /runtime/usr/share && \
     # Kopieer dynamic linker en glibc libs van toolchain
     cp /usr/aarch64-linux-gnu/lib/ld-linux-aarch64.so.1 /runtime/lib/ && \

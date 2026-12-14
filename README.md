@@ -48,6 +48,12 @@ This creates:
 - `/opt/arm64-runtime` — runtime-only libraries for the final image
 - Cross-compiler: `aarch64-linux-gnu-gcc`
 
+Create the empty ARM64 runtime base image used by the module Dockerfiles:
+
+```powershell
+echo "FROM scratch" | docker buildx build --platform linux/arm64 -t scratch-arm64:latest --load -
+```
+
 ### Step 2: Configure Module
 
 For each module:

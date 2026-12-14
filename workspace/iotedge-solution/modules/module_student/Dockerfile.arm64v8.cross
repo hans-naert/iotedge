@@ -31,7 +31,7 @@ RUN mkdir -p /runtime/lib /runtime/lib/aarch64-linux-gnu /runtime/etc /runtime/u
     echo "hosts: files dns" > /runtime/etc/nsswitch.conf
 
 # Runtime stage
-FROM scratch
+FROM scratch-arm64
 COPY --from=deps /runtime/lib/ld-linux-aarch64.so.1 /lib/
 COPY --from=deps /runtime/lib/aarch64-linux-gnu/ /lib/aarch64-linux-gnu/
 COPY --from=deps /runtime/etc/ /etc/
